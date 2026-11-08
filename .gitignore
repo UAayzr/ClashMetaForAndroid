@@ -2,6 +2,7 @@
 build/
 /app/foss/release
 /app/premium/release
+/app/meta/release
 /captures
 
 # Ignore Gradle GUI config
@@ -64,3 +65,7 @@ google-services.json
 
 # MacOS
 .DS_Store
+
+# Icon source assets
+/1000099639-Photoroom.png
+/jn.xml
